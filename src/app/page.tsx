@@ -4,8 +4,6 @@ import SignIn from "@/components/sign-in";
 import { signOut } from "next-auth/react";
 import { Octokit } from "octokit";
 
-import "@/styles/default.css";
-
 export default async function Index() {
   const session = await auth();
 
