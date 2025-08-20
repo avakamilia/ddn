@@ -4,7 +4,6 @@
 // so I can figure ripping out the guts of these components later on.
 
 import { useState } from "react";
-import Image from "next/image";
 
 interface Repository {
   owner: {
@@ -63,7 +62,7 @@ function Month({ month, alerts, selectedOrgs }: MonthProps) {
                 {alert.security_advisory.severity}
               </span>
               <div>
-                <Image
+                <img
                   src={alert.repository.owner.avatar_url}
                   alt={alert.repository.owner.login + " profile picture"}
                 />
