@@ -1,0 +1,14 @@
+services:
+  dependabot-digest-site:
+    container_name: dependabot-digest-site
+    build: .
+    restart: unless-stopped
+    ports:
+      - 3000:3000
+    env_file:
+      - .env
+    environment:
+      AUTH_SECRET: $AUTH_SECRET
+      AUTH_ORIGIN: $AUTH_ORIGIN
+      AUTH_GITHUB_ID: $AUTH_GITHUB_ID
+      AUTH_GITHUB_SECRET: $AUTH_GITHUB_SECRET
