@@ -9,6 +9,6 @@ services:
       - .env
     environment:
       AUTH_SECRET: $AUTH_SECRET
-      AUTH_ORIGIN: $AUTH_ORIGIN
+      AUTH_URL: $AUTH_URL
       AUTH_GITHUB_ID: $AUTH_GITHUB_ID
       AUTH_GITHUB_SECRET: $AUTH_GITHUB_SECRET
