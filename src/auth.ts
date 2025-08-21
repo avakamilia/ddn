@@ -16,7 +16,7 @@ declare module "next-auth/jwt" {
 
 export const { handlers, signIn, signOut, auth } = NextAuth({
   providers: [
-    Github({ authorization: { params: { scope: "repo user read:org" } } }),
+    Github({ authorization: { params: { scope: "repo read:org" } } }),
   ],
   callbacks: {
     jwt({ token, account }): JWT {
